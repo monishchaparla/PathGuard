@@ -1,4 +1,4 @@
-# PathGuard-AI GPU Environment Setup for NVIDIA RTX 5050
+# PathGuard GPU Environment Setup for NVIDIA RTX 5050
 # Run: powershell -ExecutionPolicy Bypass -File scripts/setup_gpu.ps1
 
 $ErrorActionPreference = "Stop"
@@ -10,7 +10,7 @@ if (-Not (Test-Path $PYTHON)) {
 }
 
 Write-Host "=============================================" -ForegroundColor Cyan
-Write-Host "  PathGuard-AI GPU Environment Setup" -ForegroundColor Cyan
+Write-Host "  PathGuard GPU Environment Setup" -ForegroundColor Cyan
 Write-Host "  Target: NVIDIA RTX 5050 (8GB VRAM)" -ForegroundColor Cyan
 Write-Host "=============================================" -ForegroundColor Cyan
 Write-Host ""

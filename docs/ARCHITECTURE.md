@@ -1,4 +1,4 @@
-# 🏛️ PathGuard-AI: System Architecture & Technical Specifications
+# 🏛️ PathGuard: System Architecture & Technical Specifications
 
 > **Autonomous Road Infrastructure Quality & Contractual Compliance Engine**  
 > *Built for Ministry of Road Transport & Highways (MoRTH), eMARG (PMGSY), and NHAI Contract Compliance.*
@@ -7,7 +7,7 @@
 
 ## 1. High-Level System Architecture
 
-PathGuard-AI bridges the gap between **Real-Time Edge Computer Vision** and **Automated Statutory Legal Enforcement**. The architecture is structured into six modular subsystems:
+PathGuard bridges the gap between **Real-Time Edge Computer Vision** and **Automated Statutory Legal Enforcement**. The architecture is structured into six modular subsystems:
 
 ```mermaid
 flowchart TD

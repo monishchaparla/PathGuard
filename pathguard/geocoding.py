@@ -104,7 +104,7 @@ def resolve_road_from_web(lat: float, lon: float, timeout_sec: float = 4.0) -> D
         url = f"https://nominatim.openstreetmap.org/reverse?lat={lat}&lon={lon}&format=jsonv2"
         req = urllib.request.Request(
             url,
-            headers={"User-Agent": "PathGuard-AI/2.0 (hackathon-morth-emarg-assessment)"}
+            headers={"User-Agent": "PathGuard/2.0 (hackathon-morth-emarg-assessment)"}
         )
         with urllib.request.urlopen(req, timeout=timeout_sec) as response:
             data = json.loads(response.read().decode('utf-8'))

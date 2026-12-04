@@ -1,4 +1,4 @@
-"""PathGuard-AI: Autonomous Road Infrastructure Quality & Contractual Compliance Engine.
+"""PathGuard: Autonomous Road Infrastructure Quality & Contractual Compliance Engine.
 
 Modules:
     vision      - Computer Vision & defect detection
@@ -11,4 +11,4 @@ Modules:
     ml          - Machine learning training & inference
 """
 __version__ = '2.0.0'
-__app_name__ = 'PathGuard-AI'
+__app_name__ = 'PathGuard'

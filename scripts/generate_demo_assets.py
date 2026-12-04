@@ -1,4 +1,4 @@
-"""PathGuard-AI Demo Asset Generator.
+"""PathGuard Demo Asset Generator.
 
 Runs the actual vision pipeline on real test images from the Roboflow dataset,
 applies telemetry overlays, calculates physical depth, volume, MoRTH SOR repair costs,
@@ -24,7 +24,7 @@ from pathguard.notices import estimate_repair_cost
 from pathguard.geocoding import resolve_road_from_web
 
 def main():
-    print("[INFO] Initializing PathGuard-AI Pipeline for Demo Asset Generation...")
+    print("[INFO] Initializing PathGuard Pipeline for Demo Asset Generation...")
     output_dir = Path("docs/demo_outputs")
     output_dir.mkdir(parents=True, exist_ok=True)
 

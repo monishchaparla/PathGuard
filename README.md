@@ -1,4 +1,4 @@
-# 🛡️ PathGuard-AI: Bharat Infrastructure Assessment Engine
+# 🛡️ PathGuard: Bharat Infrastructure Assessment Engine
 
 [![Python](https://img.shields.io/badge/Python-3.11-3776AB?logo=python&logoColor=white)](https://python.org)
 [![Ultralytics YOLOv8](https://img.shields.io/badge/Ultralytics-YOLOv8-FF6F00?logo=yolo&logoColor=white)](https://ultralytics.com)
@@ -19,7 +19,7 @@ India spends thousands of crores annually on highway construction and maintenanc
 2. **Contractors escape liability** during the statutory 5-Year / 10-Year Defect Liability Period (DLP).
 3. **Potholes are repeatedly counted**, inflating repair estimates and municipal budgets.
 
-**PathGuard-AI** solves this end-to-end:
+**PathGuard** solves this end-to-end:
 * 📹 **Detects Road Damage:** Runs real-time computer vision on dashcam video uploads or live camera streams.
 * 📏 **Measures True Physical Geometry:** Computes true width ($W_{cm}$), length ($L_{cm}$), depth ($D_{cm}$), and volume ($V_{m^3}$) of each defect.
 * 🌐 **Live Web Road Detection:** Uses real-time OpenStreetMap reverse geocoding to identify the exact road, jurisdiction, and pavement standard from GPS coordinates.
@@ -163,8 +163,8 @@ PATH_GUARD/
 Clone the repository and install dependencies in Python 3.11:
 ```powershell
 # Clone the repository
-git clone https://github.com/monishchaparla/PathGuard-AI.git
-cd PathGuard-AI
+git clone https://github.com/monishchaparla/PathGuard.git
+cd PathGuard
 
 # Create virtual environment
 python -m venv venv

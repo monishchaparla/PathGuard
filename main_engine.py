@@ -1,4 +1,4 @@
-"""PathGuard-AI Main Execution Engine.
+"""PathGuard Main Execution Engine.
 
 Orchestrates the full pipeline: Camera → Vision → H3 → PostGIS → DLP → Notice
 Supports both classical CV and GPU-accelerated ML inference.
@@ -294,7 +294,7 @@ class PathGuardEngine:
                 cv2.putText(display, f"FPS: {fps:.1f}", (10, 30),
                             cv2.FONT_HERSHEY_SIMPLEX, 0.8, (0, 255, 0), 2)
 
-                cv2.imshow('PathGuard-AI', display)
+                cv2.imshow('PathGuard', display)
                 if cv2.waitKey(1) & 0xFF == ord('q'):
                     break
         except KeyboardInterrupt:
@@ -316,7 +316,7 @@ class PathGuardEngine:
 
 # ── CLI entry point ───────────────────────────────────────────────────────
 def main():
-    parser = argparse.ArgumentParser(description='PathGuard-AI Engine')
+    parser = argparse.ArgumentParser(description='PathGuard Engine')
     parser.add_argument('--camera', type=int, default=0,
                         help='Camera device index')
     parser.add_argument('--video', type=str, default=None,

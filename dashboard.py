@@ -1,4 +1,4 @@
-"""PathGuard-AI Live In-Car & Infrastructure Assessment Dashboard (Bharat Edition).
+"""PathGuard Live In-Car & Infrastructure Assessment Dashboard (Bharat Edition).
 
 Streamlit + Pydeck dashboard showing:
 - Real-time camera overlays and video upload analysis
@@ -32,7 +32,7 @@ from pathguard.database import DatabaseEngine
 from pathguard.geocoding import resolve_road_from_web
 
 st.set_page_config(
-    page_title='PathGuard-AI (Bharat Edition)',
+    page_title='PathGuard (Bharat Edition)',
     layout='wide',
     page_icon='🛺',
     initial_sidebar_state='expanded'
@@ -133,7 +133,7 @@ if 'db' not in st.session_state or 'db_connected' not in st.session_state:
 
 # ── Sidebar Configuration ─────────────────────────────────────────────────────
 st.sidebar.image("https://upload.wikimedia.org/wikipedia/commons/4/41/Flag_of_India.svg", width=65)
-st.sidebar.title("PathGuard-AI")
+st.sidebar.title("PathGuard")
 st.sidebar.markdown("**Bharat Infrastructure Assessment Engine**")
 
 # 1. Supabase Cloud Connection Panel
@@ -259,7 +259,7 @@ if camera_source == "Upload Video":
 sensitivity = st.sidebar.slider("AI Sensitivity Threshold", 0.1, 1.0, 0.4)
 
 # ── Main Layout ───────────────────────────────────────────────────────────────
-st.title("🛺 PathGuard-AI: Live Windshield & Infrastructure Assessment")
+st.title("🛺 PathGuard: Live Windshield & Infrastructure Assessment")
 
 # Live Road & Contract Banner
 st.info(f"""

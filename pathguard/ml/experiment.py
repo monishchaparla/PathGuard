@@ -1,4 +1,4 @@
-"""Local Experiment Tracking for PathGuard-AI ML Pipeline.
+"""Local Experiment Tracking for PathGuard ML Pipeline.
 
 Lightweight experiment tracker that logs training runs,
 metrics, and model artifacts locally (no MLflow dependency).

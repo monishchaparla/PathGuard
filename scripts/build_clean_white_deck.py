@@ -1,4 +1,4 @@
-"""PathGuard-AI Minimalist White Presentation Generator (v2).
+"""PathGuard Minimalist White Presentation Generator (v2).
 
 Key Design Principles:
 - Minimalist White & Light Canvas (Pure #FFFFFF & soft #F8FAFC)
@@ -217,7 +217,7 @@ def create_clean_deck():
     # =========================================================================
     s3 = prs.slides.add_slide(blank_layout)
     add_slide_bg(s3)
-    add_header(s3, "Enter PathGuard-AI: Instant Detection & Legal Enforcement", "STORY NARRATIVE • PART 2")
+    add_header(s3, "Enter PathGuard: Instant Detection & Legal Enforcement", "STORY NARRATIVE • PART 2")
 
     story_solution = [
         ("1. Mount & AI Sees", "📹 45 FPS Edge Vision", 
@@ -727,7 +727,7 @@ def create_clean_deck():
     # =========================================================================
     s12 = prs.slides.add_slide(blank_layout)
     add_slide_bg(s12)
-    add_header(s12, "Why PathGuard-AI Wins: Complete Hackathon Alignment", "CONCLUSION & IMPACT")
+    add_header(s12, "Why PathGuard Wins: Complete Hackathon Alignment", "CONCLUSION & IMPACT")
 
     card_eval = add_card(s12, Inches(0.9), Inches(1.7), Inches(11.533), Inches(4.0), C_CARD, C_BORDER)
     tf_e = card_eval.text_frame
@@ -776,7 +776,7 @@ def create_clean_deck():
     pf1.font.color.rgb = C_TEXT_PRIMARY
 
     pf2 = tf_ft.add_paragraph()
-    pf2.text = "GitHub: github.com/monishchaparla/PathGuard-AI  |  Expected Demo Video: docs/demo_outputs/expected_demo_output.mp4"
+    pf2.text = "GitHub: github.com/monishchaparla/PathGuard  |  Expected Demo Video: docs/demo_outputs/expected_demo_output.mp4"
     pf2.font.size = Pt(10)
     pf2.font.color.rgb = C_SAFFRON
     pf2.space_before = Pt(2)

@@ -1,4 +1,4 @@
-"""PathGuard-AI ML Training CLI.
+"""PathGuard ML Training CLI.
 
 Complete training pipeline management:
   - Collect training data from dashcam
@@ -361,7 +361,7 @@ def cmd_full_pipeline(args):
 def main():
     """Main entry point for PathGuard ML CLI."""
     parser = argparse.ArgumentParser(
-        description='PathGuard-AI ML Training Pipeline',
+        description='PathGuard ML Training Pipeline',
         formatter_class=argparse.RawDescriptionHelpFormatter,
         epilog="""
 Examples:

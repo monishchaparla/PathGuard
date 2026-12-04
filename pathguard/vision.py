@@ -299,7 +299,7 @@ def compute_q_score(bbox_width_px: float, bbox_height_px: float, frame_roi: np.n
 
 
 class VisionPipeline:
-    """End-to-end vision pipeline for PathGuard-AI."""
+    """End-to-end vision pipeline for PathGuard."""
 
     def __init__(self, config: Dict[str, Any]):
         self.config = config

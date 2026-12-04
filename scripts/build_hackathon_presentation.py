@@ -1,4 +1,4 @@
-"""Script to build the ultimate winning PowerPoint Presentation for PathGuard-AI.
+"""Script to build the ultimate winning PowerPoint Presentation for PathGuard.
 Incorporates:
 - Modern 16:9 Widescreen slide layouts
 - Comic storytelling narrative arc (Ravi the commuter & Priya the engineer)
@@ -214,11 +214,11 @@ def create_deck():
 
     # =========================================================================
     # SLIDE 3: COMIC STORYBOARD (The Solution & Transformation)
-    # How PathGuard-AI changes the entire game
+    # How PathGuard changes the entire game
     # =========================================================================
     s3 = prs.slides.add_slide(blank_slide_layout)
     add_bg(s3)
-    add_header(s3, "Enter PathGuard-AI: The Autonomous Transformation", "COMIC STORYBOARD: PART 2")
+    add_header(s3, "Enter PathGuard: The Autonomous Transformation", "COMIC STORYBOARD: PART 2")
 
     comic_panels_part2 = [
         ("PANEL 1: Mount & Drive", "📹 Zero-Touch Sensing", 
@@ -776,7 +776,7 @@ def create_deck():
     # =========================================================================
     s12 = prs.slides.add_slide(blank_slide_layout)
     add_bg(s12)
-    add_header(s12, "Why PathGuard-AI Wins: Complete Hackathon Alignment", "EVALUATION SCORECARD")
+    add_header(s12, "Why PathGuard Wins: Complete Hackathon Alignment", "EVALUATION SCORECARD")
 
     card_score = add_card(s12, Inches(0.8), Inches(1.6), Inches(11.733), Inches(4.3))
     tf_sc = card_score.text_frame
@@ -827,7 +827,7 @@ def create_deck():
     p_f.font.color.rgb = C_WHITE
 
     p_f2 = tf_f.add_paragraph()
-    p_f2.text = "GitHub: github.com/monishchaparla/PathGuard-AI  |  Demo Video: docs/demo_outputs/expected_demo_output.mp4"
+    p_f2.text = "GitHub: github.com/monishchaparla/PathGuard  |  Demo Video: docs/demo_outputs/expected_demo_output.mp4"
     p_f2.font.size = Pt(10)
     p_f2.font.color.rgb = C_SAFFRON
 
